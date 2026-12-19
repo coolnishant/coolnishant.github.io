@@ -52,18 +52,22 @@ h1{
 	color: #fff;
     text-decoration: none;
     white-space: nowrap;
-
-    width: 10rem;
+    display: inline-block;
+    min-width: 12rem;
     border: 1px solid #fff ;
- 	padding: 11px;
+ 	padding: 11px 18px;
     margin: 10px;
-    cursor: auto;
+    cursor: pointer;
     letter-spacing: 1.4px;
     text-align: center;
     font-size: 14px;
-    
     box-sizing: border-box;
-
+    transition: all 0.25s ease-in-out;
+}
+@media(max-width: 767px) {
+.canvas {
+    width: 90%;
+}
 }
 #bio{
 	margin-bottom:  2.5rem ;
@@ -415,13 +419,13 @@ canvas {
 .technical-skills .b_label {
     display: inline-block;
     border: 1px solid #fff;
-    padding: 10px 20px;
-    margin-bottom: 10px;
+    padding: 8px 14px;
+    margin-bottom: 24px;
     text-transform: uppercase;
-    letter-spacing: 1.3px;
+    letter-spacing: 1.1px;
     transition: all 0.3s;
     color: #fff;
-    font-size: 15px;
+    font-size: 13px;
 }
 .technical-skills .bar_group .elastic {
     background: #fff;
@@ -744,4 +748,105 @@ label {
     background-size: cover;
   background-position: 50% 50%;
   background-repeat: no-repeat;
+}
+
+/* ---------------------------------------
+   Relocation Note & Experience/Education
+----------------------------------------- */
+.about-me .introduction p.relocation-note {
+    margin-top: 15px;
+    padding: 10px 14px;
+    background: #f4f4f4;
+    border-left: 3px solid #333;
+    color: #333;
+    font-size: 1.35rem;
+    line-height: 1.6;
+}
+.about-me .personal-wrapper a {
+    color: #555;
+    text-decoration: none;
+}
+.about-me .personal-wrapper a:hover {
+    color: #111;
+    background: transparent;
+    text-decoration: underline;
+}
+
+.resume-section {
+    padding: 80px 0 60px;
+    background: #f8f8f8;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+.resume-section .resume-columns {
+    margin-top: 40px;
+}
+.resume-section .resume-col-title {
+    font-size: 2rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #333;
+    color: #222;
+}
+.resume-section .resume-col-title i {
+    margin-right: 8px;
+}
+.resume-section .resume-col-spaced {
+    margin-top: 30px;
+}
+.resume-section .timeline-card {
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    border-left: 3px solid #333;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+.resume-section .timeline-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.resume-section .timeline-header h4 {
+    font-size: 1.6rem;
+    color: #222;
+    margin: 0;
+}
+.resume-section .timeline-date {
+    font-size: 1.25rem;
+    color: #666;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.resume-section .timeline-org {
+    font-size: 1.35rem;
+    color: #555;
+    font-weight: 600;
+    margin: 5px 0 10px;
+}
+.resume-section .timeline-detail {
+    margin-top: 8px;
+    font-size: 1.35rem;
+    color: #555;
+    line-height: 1.6;
+}
+.resume-section .timeline-card ul {
+    margin: 0;
+    padding-left: 18px;
+    color: #555;
+}
+.resume-section .timeline-card li {
+    font-size: 1.35rem;
+    line-height: 1.6;
+    margin-bottom: 6px;
+}
+.resume-section .timeline-card li:last-child {
+    margin-bottom: 0;
+}
+.resume-section .awards-list {
+    padding-left: 18px;
 }
