@@ -512,19 +512,47 @@ canvas {
 .technical-skills .skill-groups {
     position: relative;
     z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 22px;
     margin-top: 35px;
-    padding-bottom: 20px;
+    padding-bottom: 24px;
 }
 .technical-skills .skill-group-card {
     background: rgba(18, 18, 18, 0.88);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-    border-radius: 4px;
-    padding: 24px 20px;
-    margin-bottom: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-top: 2px solid rgba(255, 255, 255, 0.45);
+    border-radius: 6px;
+    padding: 22px 22px 24px;
     text-align: left;
-    min-height: 190px;
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.55s ease, transform 0.55s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.technical-skills .skill-group-card:nth-child(2) {
+    transition-delay: 0.1s;
+}
+.technical-skills .skill-group-card:nth-child(3) {
+    transition-delay: 0.2s;
+}
+.technical-skills .skill-group-card:nth-child(4) {
+    transition-delay: 0.3s;
+}
+.technical-skills .skill-group-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.technical-skills .skill-group-card.is-visible:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, 0.38);
+    border-top-color: #fff;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    transition-delay: 0s;
 }
 .technical-skills .skill-group-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     color: #fff;
     font-size: 1.5rem;
     font-weight: 700;
@@ -532,21 +560,39 @@ canvas {
     text-transform: uppercase;
     margin: 0 0 16px;
     padding-bottom: 10px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+.technical-skills .skill-group-title i {
+    font-size: 1.8rem;
+    color: #dcdcdc;
 }
 .technical-skills .skill-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 9px;
 }
 .technical-skills .skill-tag {
     display: inline-block;
     padding: 6px 12px;
     font-size: 1.3rem;
-    color: #f2f2f2;
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-    border-radius: 3px;
+    color: #eaeaea;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    cursor: default;
+}
+.technical-skills .skill-tag--primary {
+    color: #fff;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.42);
+}
+.technical-skills .skill-tag:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.2);
+    border-color: #fff;
+    color: #fff;
 }
 /* ---------------------------------------
             start contact Section 

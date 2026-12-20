@@ -8,7 +8,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-  <link rel="stylesheet" type="text/css" href="home-stylesheet.css?v=2">
+  <link rel="stylesheet" type="text/css" href="home-stylesheet.css?v=3">
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
@@ -352,61 +352,53 @@
 						Embedded security, virtualization, cryptography, and automotive safety standards.
 					</p>
 				</div>
-				<div class="skill-groups row">
-					<div class="col-md-6 col-sm-12">
-						<div class="skill-group-card">
-							<h3 class="skill-group-title">Languages &amp; Architecture</h3>
-							<div class="skill-tags">
-								<span class="skill-tag">C</span>
-								<span class="skill-tag">C++</span>
-								<span class="skill-tag">AArch64</span>
-								<span class="skill-tag">TrustZone / TEE</span>
-								<span class="skill-tag">OS Internals</span>
-								<span class="skill-tag">Data Structures &amp; Algorithms</span>
-							</div>
+				<div class="skill-groups">
+					<div class="skill-group-card">
+						<h3 class="skill-group-title"><i class="ion-code"></i> Languages &amp; Architecture</h3>
+						<div class="skill-tags">
+							<span class="skill-tag skill-tag--primary">C</span>
+							<span class="skill-tag skill-tag--primary">C++</span>
+							<span class="skill-tag skill-tag--primary">AArch64</span>
+							<span class="skill-tag skill-tag--primary">TrustZone / TEE</span>
+							<span class="skill-tag">OS Internals</span>
+							<span class="skill-tag">Data Structures &amp; Algorithms</span>
 						</div>
 					</div>
-					<div class="col-md-6 col-sm-12">
-						<div class="skill-group-card">
-							<h3 class="skill-group-title">Security &amp; Cryptography</h3>
-							<div class="skill-tags">
-								<span class="skill-tag">Secure Boot (Secboot)</span>
-								<span class="skill-tag">DICE</span>
-								<span class="skill-tag">PKCS#11</span>
-								<span class="skill-tag">SHE</span>
-								<span class="skill-tag">XTS-AES</span>
-								<span class="skill-tag">SHA-3</span>
-								<span class="skill-tag">Key Management</span>
-								<span class="skill-tag">CP-ABE (RSA / ECC)</span>
-							</div>
+					<div class="skill-group-card">
+						<h3 class="skill-group-title"><i class="ion-locked"></i> Security &amp; Cryptography</h3>
+						<div class="skill-tags">
+							<span class="skill-tag skill-tag--primary">Secure Boot (Secboot)</span>
+							<span class="skill-tag skill-tag--primary">DICE</span>
+							<span class="skill-tag skill-tag--primary">PKCS#11</span>
+							<span class="skill-tag">SHE</span>
+							<span class="skill-tag">XTS-AES</span>
+							<span class="skill-tag">SHA-3</span>
+							<span class="skill-tag">Key Management</span>
+							<span class="skill-tag">CP-ABE (RSA / ECC)</span>
 						</div>
 					</div>
-					<div class="col-md-6 col-sm-12">
-						<div class="skill-group-card">
-							<h3 class="skill-group-title">OS &amp; Virtualization</h3>
-							<div class="skill-tags">
-								<span class="skill-tag">QNX Hypervisor</span>
-								<span class="skill-tag">QNX</span>
-								<span class="skill-tag">Linux Vehicle</span>
-								<span class="skill-tag">Android Automotive</span>
-								<span class="skill-tag">Para-virtualized Gateways</span>
-								<span class="skill-tag">SMC Gatekeeping</span>
-							</div>
+					<div class="skill-group-card">
+						<h3 class="skill-group-title"><i class="ion-cube"></i> OS &amp; Virtualization</h3>
+						<div class="skill-tags">
+							<span class="skill-tag skill-tag--primary">QNX Hypervisor</span>
+							<span class="skill-tag">QNX</span>
+							<span class="skill-tag">Linux Vehicle</span>
+							<span class="skill-tag">Android Automotive</span>
+							<span class="skill-tag">Para-virtualized Gateways</span>
+							<span class="skill-tag">SMC Gatekeeping</span>
 						</div>
 					</div>
-					<div class="col-md-6 col-sm-12">
-						<div class="skill-group-card">
-							<h3 class="skill-group-title">Standards &amp; Tooling</h3>
-							<div class="skill-tags">
-								<span class="skill-tag">ISO 26262</span>
-								<span class="skill-tag">ASPICE</span>
-								<span class="skill-tag">MISRA-C / C++</span>
-								<span class="skill-tag">NIST CAVP</span>
-								<span class="skill-tag">Git</span>
-								<span class="skill-tag">Perforce</span>
-								<span class="skill-tag">OpenSSH</span>
-								<span class="skill-tag">Claude CLI Workflows</span>
-							</div>
+					<div class="skill-group-card">
+						<h3 class="skill-group-title"><i class="ion-gear-b"></i> Standards &amp; Tooling</h3>
+						<div class="skill-tags">
+							<span class="skill-tag skill-tag--primary">ISO 26262</span>
+							<span class="skill-tag skill-tag--primary">ASPICE</span>
+							<span class="skill-tag">MISRA-C / C++</span>
+							<span class="skill-tag">NIST CAVP</span>
+							<span class="skill-tag">Git</span>
+							<span class="skill-tag">Perforce</span>
+							<span class="skill-tag">OpenSSH</span>
+							<span class="skill-tag">Claude CLI Workflows</span>
 						</div>
 					</div>
 				</div>
@@ -538,6 +530,25 @@ $('#scroll').fadeOut();
 
 <script src="particles.js"></script>
 <script src="js/app.js"></script>
+<script>
+(function () {
+	var cards = document.querySelectorAll('.skill-group-card');
+	if (!cards.length) return;
+	if (!('IntersectionObserver' in window)) {
+		cards.forEach(function (c) { c.classList.add('is-visible'); });
+		return;
+	}
+	var observer = new IntersectionObserver(function (entries) {
+		entries.forEach(function (entry) {
+			if (entry.isIntersecting) {
+				entry.target.classList.add('is-visible');
+				observer.unobserve(entry.target);
+			}
+		});
+	}, { threshold: 0.15 });
+	cards.forEach(function (card) { observer.observe(card); });
+})();
+</script>
 
 </body>
 
