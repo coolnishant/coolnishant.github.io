@@ -54,7 +54,7 @@ $(function () {
 
         $submitBtn.prop("disabled", true).addClass("disabled").text("Sending...");
 
-        fetch("https://formsubmit.co/ajax/nishant2raj@gmail.com", {
+        fetch("https://formsubmit.co/ajax/b5df43abdbf579552d044e2a0b6d684b", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",
