@@ -511,16 +511,18 @@ canvas {
 }
 .technical-skills .skill-groups {
     position: relative;
+    z-index: 2;
     margin-top: 35px;
     padding-bottom: 20px;
 }
 .technical-skills .skill-group-card {
-    background: rgba(24, 24, 24, 0.78);
-    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(18, 18, 18, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 4px;
     padding: 24px 20px;
     margin-bottom: 24px;
     text-align: left;
-    min-height: 220px;
+    min-height: 190px;
 }
 .technical-skills .skill-group-title {
     color: #fff;
