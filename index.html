@@ -245,7 +245,7 @@
 							<div class="timeline-org">Qualcomm · Hyderabad, India</div>
 							<ul>
 								<li>Architect and lead system-level hardware-backed security features (Secure Boot, DICE, PKCS#11, and cryptographic key management) for QNX Hypervisor environments in Tier-1 automotive infotainment platforms.</li>
-								<li>Design native and para-virtualized security components exposing hardware cryptographic capabilities across 2+ isolated guest VMs (Android Automotive, Linux Vehicle, QNX) on AArch64.</li>
+								<li>Design native and para-virtualized security components exposing hardware cryptographic capabilities across multi-VM guest environments (Android Automotive, Linux Vehicle, QNX) on AArch64.</li>
 								<li>Authored 10 automotive security patent filings (1 granted US patent, 9 pending), resolved complex cross-subsystem security bottlenecks, and mentored 5 engineers through architecture and code reviews.</li>
 								<li>Engineered an agentic AI-assisted development workflow via Claude CLI automating the end-to-end firmware lifecycle (code edits, compilation, hardware flashing, OpenSSH testing, and log analysis), reducing debug, testing, and overall SDLC turnaround time.</li>
 							</ul>
@@ -259,8 +259,8 @@
 							<div class="timeline-org">Qualcomm · Hyderabad, India</div>
 							<ul>
 								<li>Developed core security software components on QNX Hypervisor for automotive virtualized environments.</li>
-								<li>Engineered a secure HLOS (Linux/Android)-to-TrustZone/TEE gateway across 2+ virtualized guest VMs, ensuring strict isolation of cryptographic assets with minimal latency overhead.</li>
-								<li>Implemented Secure Hardware Extension (SHE) and Disk Encryption across all 2+ Virtual Machines (VMs) (Android Automotive, Linux Vehicle, QNX).</li>
+								<li>Engineered a secure HLOS (Linux/Android)-to-TrustZone/TEE gateway across virtualized guest VMs, ensuring strict isolation of cryptographic assets with minimal latency overhead.</li>
+								<li>Implemented Secure Hardware Extension (SHE) and Disk Encryption across all virtualized guest VMs (Android Automotive, Linux Vehicle, QNX).</li>
 							</ul>
 						</div>
 
@@ -285,7 +285,7 @@
 							<div class="timeline-org">Indian Institute of Science (IISc) · Bangalore, India</div>
 							<ul>
 								<li>Implemented the SHA-3 Bit-Oriented hashing algorithm and XTS-AES block cipher mode for disk encryption/decryption.</li>
-								<li>Performed validation testing of NIST-recommended cryptographic algorithms using the Cryptographic Algorithm Validation Program (CAVP) tool.</li>
+								<li>Performed validation testing of NIST-recommended cryptographic algorithms using the Cryptographic Algorithm Validation Program (CAVP) tool (<a href="https://github.com/coolnishant/Cryptographic-Algorithm-implementation-and-validation-of-SHA3-and-XTS-AES-CAVP-" target="_blank" rel="noopener noreferrer">GitHub Repository</a>).</li>
 							</ul>
 						</div>
 					</div>
@@ -352,84 +352,63 @@
 						Embedded security, virtualization, cryptography, and automotive safety standards.
 					</p>
 				</div>
-				<!-- start main skills-->
-				<div class="skills-wrapper row">
-				<!--main skill no:1-->
-				<div class="skill col-sm-6 col-md-3">
-					<div class="chart center" data-percent="95">
-						<span>
-							<span id="chart_num_1">95</span>
-							%
-						</span>
-					</div>
-					<h2>C / C++</h2>
-				</div>
-
-				<!--main skill no:2-->
-				<div class="skill col-sm-6 col-md-3">
-					<div class="chart center" data-percent="90">
-						<span>
-							<span id="chart_num_2">90</span>
-							%
-						</span>
-					</div>
-					<h2>AArch64 TrustZone &amp; TEE</h2>
-				</div>
-
-				<!--main skill no:3-->
-				<div class="skill col-sm-6 col-md-3">
-					<div class="chart center" data-percent="90">
-						<span>
-							<span id="chart_num_3">90</span>
-							%
-						</span>
-					</div>
-					<h2>QNX Hypervisor</h2>
-				</div>
-				<!--main skill no:4-->
-				<div class="skill col-sm-6 col-md-3">
-					<div class="chart center" data-percent="90">
-						<span>
-							<span id="chart_num_4">90</span>
-							%
-						</span>
-					</div>
-					<h2>Secure Boot &amp; Crypto</h2>
-				</div>
-			</div>
-			<!--End main skills-->
-
-			<div class="other-skills">
-					<h2>TECHNOLOGIES, OS &amp; STANDARDS</h2>
-					<div class="heading-line"></div>
-					<p class="title">Production systems, compliance frameworks, and tooling</p>
-					<!-- Start other skills -->
-					<div class="skills-wrapper row">
-						<!-- Skill No. 1 -->
-						<div class="bar_group col-md-6 col-xs-12 group_ident-1" data-max="100">
-							<div class=" bar_group__bar thick elastic" data-value="95" data-tooltip="true" data-label="Secure Boot (Secboot), DICE, PKCS#11, SHE" data-show-values="true" data-unit="%"></div>
-						</div> 
-						<!-- Skill No. 2 -->
-						<div class="bar_group col-md-6 col-xs-12 group_ident-2" data-max="100">
-							<div class=" bar_group__bar thick elastic" data-value="90" data-tooltip="true" data-label="QNX, Linux Vehicle &amp; Android Automotive" data-show-values="true" data-unit="%"></div>
-						</div> 
-						<!-- Skill No. 3 -->
-						<div class="bar_group col-md-6 col-xs-12 group_ident-3" data-max="100">
-							<div class=" bar_group__bar thick elastic" data-value="90" data-tooltip="true" data-label="ISO 26262, ASPICE &amp; MISRA-C/C++" data-show-values="true" data-unit="%"></div>
+				<div class="skill-groups row">
+					<div class="col-md-6 col-sm-12">
+						<div class="skill-group-card">
+							<h3 class="skill-group-title">Languages &amp; Architecture</h3>
+							<div class="skill-tags">
+								<span class="skill-tag">C</span>
+								<span class="skill-tag">C++</span>
+								<span class="skill-tag">AArch64</span>
+								<span class="skill-tag">TrustZone / TEE</span>
+								<span class="skill-tag">OS Internals</span>
+								<span class="skill-tag">Data Structures &amp; Algorithms</span>
+							</div>
 						</div>
-						<!-- Skill No. 4 -->
-						<div class="bar_group col-md-6 col-xs-12 group_ident-4" data-max="100">
-							<div class=" bar_group__bar thick elastic" data-value="90" data-tooltip="true" data-label="Cryptography &amp; XTS-AES Encryption" data-show-values="true" data-unit="%"></div>
+					</div>
+					<div class="col-md-6 col-sm-12">
+						<div class="skill-group-card">
+							<h3 class="skill-group-title">Security &amp; Cryptography</h3>
+							<div class="skill-tags">
+								<span class="skill-tag">Secure Boot (Secboot)</span>
+								<span class="skill-tag">DICE</span>
+								<span class="skill-tag">PKCS#11</span>
+								<span class="skill-tag">SHE</span>
+								<span class="skill-tag">XTS-AES</span>
+								<span class="skill-tag">SHA-3</span>
+								<span class="skill-tag">Key Management</span>
+								<span class="skill-tag">CP-ABE (RSA / ECC)</span>
+							</div>
 						</div>
-						<!-- Skill No. 5 -->
-						<div class="bar_group col-md-6 col-xs-12 group_ident-5" data-max="100">
-							<div class=" bar_group__bar thick elastic" data-value="90" data-tooltip="true" data-label="OS Internals, Virtualization &amp; DSA" data-show-values="true" data-unit="%"></div>
+					</div>
+					<div class="col-md-6 col-sm-12">
+						<div class="skill-group-card">
+							<h3 class="skill-group-title">OS &amp; Virtualization</h3>
+							<div class="skill-tags">
+								<span class="skill-tag">QNX Hypervisor</span>
+								<span class="skill-tag">QNX</span>
+								<span class="skill-tag">Linux Vehicle</span>
+								<span class="skill-tag">Android Automotive</span>
+								<span class="skill-tag">Para-virtualized Gateways</span>
+								<span class="skill-tag">SMC Gatekeeping</span>
+							</div>
 						</div>
-						<!-- Skill No. 6 -->
-						<div class="bar_group col-md-6 col-xs-12 group_ident-6" data-max="100">
-							<div class=" bar_group__bar thick elastic" data-value="90" data-tooltip="true" data-label="Git, Perforce &amp; Claude CLI Workflows" data-show-values="true" data-unit="%"></div>
+					</div>
+					<div class="col-md-6 col-sm-12">
+						<div class="skill-group-card">
+							<h3 class="skill-group-title">Standards &amp; Tooling</h3>
+							<div class="skill-tags">
+								<span class="skill-tag">ISO 26262</span>
+								<span class="skill-tag">ASPICE</span>
+								<span class="skill-tag">MISRA-C / C++</span>
+								<span class="skill-tag">NIST CAVP</span>
+								<span class="skill-tag">Git</span>
+								<span class="skill-tag">Perforce</span>
+								<span class="skill-tag">OpenSSH</span>
+								<span class="skill-tag">Claude CLI Workflows</span>
+							</div>
 						</div>
-					</div>	<!-- End other skills -->
+					</div>
 				</div>
 			</div>
 		</div>
@@ -441,7 +420,7 @@
 				<div class="title wow fadeInUp" data-wow-duration="0.5s" data-wow-offset="200" style="visibility: visible; animation-duration: 0.5s; animation-name: fadeInUp;">
 					<h2 class="h2">Get in touch</h2>
 					<div class="heading-line"></div>
-					<p class="main-para">nishant2raj@gmail.com · +91 8972258387</p>
+					<p class="main-para">nishant2raj@gmail.com</p>
 				</div>
 				<div class="row form-wrapper">
 					<div class="col-md-8 col-md-offset-2 wow fadeInUp" data-wow-duration="0.5s" data-wow-offset="200" style="visibility: visible; animation-duration: 0.5s; animation-name: fadeInUp;">

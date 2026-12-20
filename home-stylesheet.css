@@ -509,6 +509,43 @@ canvas {
 .technical-skills .b_tooltip span {
     color: #000;
 }
+.technical-skills .skill-groups {
+    position: relative;
+    margin-top: 35px;
+    padding-bottom: 20px;
+}
+.technical-skills .skill-group-card {
+    background: rgba(24, 24, 24, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    padding: 24px 20px;
+    margin-bottom: 24px;
+    text-align: left;
+    min-height: 220px;
+}
+.technical-skills .skill-group-title {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+.technical-skills .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.technical-skills .skill-tag {
+    display: inline-block;
+    padding: 6px 12px;
+    font-size: 1.3rem;
+    color: #f2f2f2;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 3px;
+}
 /* ---------------------------------------
             start contact Section 
 ----------------------------------------- */
